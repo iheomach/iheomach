@@ -1,12 +1,14 @@
-# Richard Omorotionmwan
+# Richard Omor
 
 Platform and infrastructure engineer working across cloud infrastructure and applied AI. I build reliable production systems, automate cloud provisioning and deployments, and develop AI agent workflows and evaluation tools.
 
-## Experience
+## Experience & skills
 
-- **Credian | Founding Engineer** · Jun 2026 – Present<br /> Provisioning cloud infrastructure with Terraform for a fintech product that provides authorization and policy controls for AI-agent purchases. Building CI/CD workflows to automate code promotion across environments.
-- **AIMCo | Data & AI Platform Engineer Intern** · Sep 2024 – Oct 2025<br /> Automated Databricks Unity Catalog infrastructure with Terraform and built Azure DevOps CI/CD pipelines for dbt.
-- **Suncor | Data Analyst Co-op** · May 2023 – Aug 2024<br /> Built Python, SQL, and PySpark pipelines to automate reporting and data workflows.
+- **Cloud infrastructure:** Build Terraform modules for Azure, AWS, and Cloudflare to support repeatable deployments and data migrations across geographic environments.
+- **Data platforms:** Develop Databricks and Unity Catalog infrastructure, manage access controls, and build PySpark notebooks with Delta Sharing for migrations across workspaces.
+- **Delivery automation:** Build GitHub Actions and Azure DevOps pipelines with resumable release checks, dbt tests, and schema validation.
+- **Platform operations:** Monitor data pipelines, investigate incidents, restore ingestion, and build alerts, runbooks, diagnostic tools, and cost dashboards.
+- **Applied AI:** Build full-stack TypeScript tools, agent workflows, data-freshness checks, and LLM evaluation harnesses.
 
 ## Education
 
