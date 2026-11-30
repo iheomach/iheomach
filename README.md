@@ -1,4 +1,4 @@
-# Richard Omor
+# Richard Omorotionmwan
 
 Platform and infrastructure engineer working across cloud infrastructure and applied AI. I build reliable production systems, automate cloud provisioning and deployments, and develop AI agent workflows and evaluation tools.
 
