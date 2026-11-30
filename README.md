@@ -1,14 +1,14 @@
 # Richard Omorotionmwan
 
-Platform and infrastructure engineer working across cloud infrastructure and applied AI. I build reliable production systems, automate cloud provisioning and deployments, and develop AI agent workflows and evaluation tools.
+I'm a platform and infrastructure engineer with experience in cloud automation, data platforms, and applied AI.
 
 ## Experience & skills
 
-- **Cloud infrastructure:** Build Terraform modules for Azure, AWS, and Cloudflare to support repeatable deployments and data migrations across geographic environments.
-- **Data platforms:** Develop Databricks and Unity Catalog infrastructure, manage access controls, and build PySpark notebooks with Delta Sharing for migrations across workspaces.
-- **Delivery automation:** Build GitHub Actions and Azure DevOps pipelines with resumable release checks, dbt tests, and schema validation.
-- **Platform operations:** Monitor data pipelines, investigate incidents, restore ingestion, and build alerts, runbooks, diagnostic tools, and cost dashboards.
-- **Applied AI:** Build full-stack TypeScript tools, agent workflows, data-freshness checks, and LLM evaluation harnesses.
+- **Cloud infrastructure:** Built reusable Terraform modules for Azure, AWS, and Cloudflare to support repeatable deployments and data migrations across regions.
+- **Data platforms:** Developed Databricks and Unity Catalog infrastructure, managed access controls, and created PySpark notebooks using Delta Sharing for migrations across workspaces.
+- **Delivery automation:** Built GitHub Actions and Azure DevOps pipelines with resumable release checks, dbt tests, and schema validation.
+- **Platform operations:** Monitored data pipelines, investigated incidents, restored ingestion, and created alerts, runbooks, diagnostic tools, and cost dashboards.
+- **Applied AI:** Built full-stack TypeScript tools, agent workflows, data-freshness checks, and LLM evaluation harnesses.
 
 ## Education
 
